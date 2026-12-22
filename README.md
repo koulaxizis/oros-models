@@ -77,6 +77,36 @@ GitHub Pages serves up to 1 GB per site: a direction is 15 to 30 MB, all of
 them together about 885 MB, so a language more than these needs a second
 repository.
 
+## assets/
+
+The icon and emoji packs of orOS Atelier ("Elements › More icons and emoji",
+`designkit/packs.js` in [koulaxizis/oros](https://github.com/koulaxizis/oros)).
+Unlike the folders above these are not upstream files as they stand: each
+pack is one JSON file that `assets/make.js` writes from the unchanged upstream
+releases (`node assets/make.js <sources folder>`; the header of `make.js` says
+what goes in and what changes on the way). Brand logos are left out of every
+set. Each set's licence is next to its packs, unchanged.
+
+| Pack | File | Items | Download | Licence |
+|---|---|---|---|---|
+| Tabler Icons 3.61.0 outline | `tabler-line.json` | 5321 | 1.4 MB | MIT, [LICENSE-tabler.txt](assets/LICENSE-tabler.txt) |
+| Tabler Icons 3.61.0 filled | `tabler-solid.json` | 1341 | 0.7 MB | MIT |
+| Phosphor Icons 2.1.1 regular | `phosphor-regular.json` | 1434 | 0.7 MB | MIT, [LICENSE-phosphor.txt](assets/LICENSE-phosphor.txt) |
+| Phosphor Icons 2.1.1 bold | `phosphor-bold.json` | 1434 | 0.7 MB | MIT |
+| Phosphor Icons 2.1.1 fill | `phosphor-fill.json` | 1434 | 0.6 MB | MIT |
+| Phosphor Icons 2.1.1 light | `phosphor-light.json` | 1434 | 0.7 MB | MIT |
+| Phosphor Icons 2.1.1 thin | `phosphor-thin.json` | 1434 | 0.7 MB | MIT |
+| Lucide 1.94.0 | `lucide.json` | 2196 | 0.7 MB | ISC, [LICENSE-lucide.txt](assets/LICENSE-lucide.txt) |
+| Fluent Emoji Flat (microsoft/fluentui-emoji `1ffb34c`, 2026-08-24) | `fluent-flat.json` | 1586 | 5.3 MB | MIT, [LICENSE-fluent.txt](assets/LICENSE-fluent.txt) |
+| Fluent Emoji High Contrast (same commit) | `fluent-mono.json` | 1514 | 5.8 MB | MIT |
+
+`assets/index.json` lists each file's size and SHA-256. orOS pins the same
+table in its code (`node designkit/make-packs.js <this checkout>` rewrites it
+there), downloads a pack only when the person presses Download and keeps it
+in IndexedDB after checking size, hash and contents. To update a set, unpack
+the new upstream release, run `make.js`, open a pull request here, and only
+after it is live update the table in orOS.
+
 ## mockups/
 
 The garment models of orOS Mockups (`mockups/goods/cloth3d.js` in

@@ -12,7 +12,12 @@
    "lic": "MIT",
    "by": "Paweł Kuna",
    "url": "https://tabler.io/icons",
-   "ver": "3.61.0"
+   "ver": "3.61.0",
+   "e5": {
+    "file": "tabler-line.e5",
+    "size": 2043264,
+    "sha": "658778af5de282117d76251198fbc7b31983aed6772b29b5edc7e9f21cefddbc"
+   }
   },
   "tabler-solid": {
    "file": "tabler-solid.json",
@@ -25,7 +30,12 @@
    "lic": "MIT",
    "by": "Paweł Kuna",
    "url": "https://tabler.io/icons",
-   "ver": "3.61.0"
+   "ver": "3.61.0",
+   "e5": {
+    "file": "tabler-solid.e5",
+    "size": 514944,
+    "sha": "5558efa7ae529703e3afe0560a93e85353ba8e3407c9992774f7429315409c2a"
+   }
   },
   "phosphor-regular": {
    "file": "phosphor-regular.json",
@@ -38,7 +48,12 @@
    "lic": "MIT",
    "by": "Phosphor Icons (Helena Zhang, Tobias Fried)",
    "url": "https://phosphoricons.com",
-   "ver": "2.1.1"
+   "ver": "2.1.1",
+   "e5": {
+    "file": "phosphor-regular.e5",
+    "size": 550656,
+    "sha": "54e0685bbbf2b8c8a47b11ba1c9ba9d31ad6188ae19112101179a2bd17601d13"
+   }
   },
   "phosphor-bold": {
    "file": "phosphor-bold.json",
@@ -51,7 +66,12 @@
    "lic": "MIT",
    "by": "Phosphor Icons (Helena Zhang, Tobias Fried)",
    "url": "https://phosphoricons.com",
-   "ver": "2.1.1"
+   "ver": "2.1.1",
+   "e5": {
+    "file": "phosphor-bold.e5",
+    "size": 550656,
+    "sha": "0aca22f1d4dff93042cefe3a967b62fc19a8f8e889cf9faddf31b7c6a88f8b08"
+   }
   },
   "phosphor-fill": {
    "file": "phosphor-fill.json",
@@ -64,7 +84,12 @@
    "lic": "MIT",
    "by": "Phosphor Icons (Helena Zhang, Tobias Fried)",
    "url": "https://phosphoricons.com",
-   "ver": "2.1.1"
+   "ver": "2.1.1",
+   "e5": {
+    "file": "phosphor-fill.e5",
+    "size": 550656,
+    "sha": "629a952d9b4e1b2b1e5aa563304007ea3121dad5c727c442e992f21af025262b"
+   }
   },
   "phosphor-light": {
    "file": "phosphor-light.json",
@@ -77,7 +102,12 @@
    "lic": "MIT",
    "by": "Phosphor Icons (Helena Zhang, Tobias Fried)",
    "url": "https://phosphoricons.com",
-   "ver": "2.1.1"
+   "ver": "2.1.1",
+   "e5": {
+    "file": "phosphor-light.e5",
+    "size": 550656,
+    "sha": "7dee337907ddcc53d84228d1ab6c8d343cbab7ee1f49cc69c688ce01a236387c"
+   }
   },
   "phosphor-thin": {
    "file": "phosphor-thin.json",
@@ -90,7 +120,12 @@
    "lic": "MIT",
    "by": "Phosphor Icons (Helena Zhang, Tobias Fried)",
    "url": "https://phosphoricons.com",
-   "ver": "2.1.1"
+   "ver": "2.1.1",
+   "e5": {
+    "file": "phosphor-thin.e5",
+    "size": 550656,
+    "sha": "c59bd35817f78e3dbae05258017b4413d7ea30383298d4fdeaf26029194086f9"
+   }
   },
   "lucide": {
    "file": "lucide.json",
@@ -103,7 +138,12 @@
    "lic": "ISC",
    "by": "Lucide Contributors",
    "url": "https://lucide.dev",
-   "ver": "1.94.0"
+   "ver": "1.94.0",
+   "e5": {
+    "file": "lucide.e5",
+    "size": 843264,
+    "sha": "0970b31593d8c3cbec14ce4138f5ec4125412187b696817a9c1d3015a1cab14e"
+   }
   },
   "fluent-flat": {
    "file": "fluent-flat.json",
@@ -116,7 +156,12 @@
    "lic": "MIT",
    "by": "Microsoft Corporation",
    "url": "https://github.com/microsoft/fluentui-emoji",
-   "ver": "1ffb34c752ec"
+   "ver": "1ffb34c752ec",
+   "e5": {
+    "file": "fluent-flat.e5",
+    "size": 609024,
+    "sha": "b3e5047ee2994d3861faf993c1766ed6f6683ff2dbccf8711df9f1b80625e094"
+   }
   },
   "fluent-mono": {
    "file": "fluent-mono.json",
@@ -129,7 +174,12 @@
    "lic": "MIT",
    "by": "Microsoft Corporation",
    "url": "https://github.com/microsoft/fluentui-emoji",
-   "ver": "1ffb34c752ec"
+   "ver": "1ffb34c752ec",
+   "e5": {
+    "file": "fluent-mono.e5",
+    "size": 581376,
+    "sha": "7b6eace21851fd848dc8b268edabb81810fd401aeb397d006bb222cf7ebbfcfd"
+   }
   }
  }
 }

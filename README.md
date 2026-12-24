@@ -100,7 +100,15 @@ set. Each set's licence is next to its packs, unchanged.
 | Fluent Emoji Flat (microsoft/fluentui-emoji `1ffb34c`, 2026-08-24) | `fluent-flat.json` | 1586 | 5.3 MB | MIT, [LICENSE-fluent.txt](assets/LICENSE-fluent.txt) |
 | Fluent Emoji High Contrast (same commit) | `fluent-mono.json` | 1514 | 5.8 MB | MIT |
 
-`assets/index.json` lists each file's size and SHA-256. orOS pins the same
+Each pack also has `<id>.e5`: its search-by-meaning vectors (Atelier's
+"By meaning"), one per item in the pack's order, 384 signed bytes each, made
+by `node assets/make-e5.js <oros checkout>` after `make.js`. The script runs
+orOS's own `semantic.js` (multilingual-e5-small, from the
+oros-models-vision mirror, checked by SHA-256) in Chromium through
+Playwright, so the vectors are the ones a device would make; a phone then
+does not spend minutes embedding thousands of names.
+
+`assets/index.json` lists each file's size and SHA-256 (the vectors under `e5`). orOS pins the same
 table in its code (`node designkit/make-packs.js <this checkout>` rewrites it
 there), downloads a pack only when the person presses Download and keeps it
 in IndexedDB after checking size, hash and contents. To update a set, unpack

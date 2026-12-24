@@ -251,6 +251,17 @@
      "licence": "Unicode-3.0",
      "source": "Unicode CLDR annotations 49.0.0",
      "bytes": 149069
+    },
+    "voice": {
+     "voices": [
+      {
+       "id": "cs-jirka",
+       "name": "Jirka",
+       "bytes": 63228138,
+       "licence": "CC-BY-4.0",
+       "source": "Piper voice cs_CZ-jirka-medium (rhasspy/piper-voices; base Hi-Fi TTS, NVIDIA, reader Cori Samuel)"
+      }
+     ]
     }
    }
   },
@@ -430,6 +441,17 @@
      "licence": "Unicode-3.0",
      "source": "Unicode CLDR annotations 49.0.0",
      "bytes": 78868
+    },
+    "voice": {
+     "voices": [
+      {
+       "id": "es-davefx",
+       "name": "Davefx",
+       "bytes": 63228159,
+       "licence": "CC0-1.0",
+       "source": "Piper voice es_ES-davefx-medium (rhasspy/piper-voices)"
+      }
+     ]
     }
    }
   },
@@ -497,6 +519,17 @@
      "licence": "Unicode-3.0",
      "source": "Unicode CLDR annotations 49.0.0",
      "bytes": 90099
+    },
+    "voice": {
+     "voices": [
+      {
+       "id": "fi-harri",
+       "name": "Harri",
+       "bytes": 63228063,
+       "licence": "CC0-1.0",
+       "source": "Piper voice fi_FI-harri-medium (rhasspy/piper-voices)"
+      }
+     ]
     }
    }
   },
@@ -665,6 +698,17 @@
      "licence": "Unicode-3.0",
      "source": "Unicode CLDR annotations 49.0.0",
      "bytes": 101706
+    },
+    "voice": {
+     "voices": [
+      {
+       "id": "hu-anna",
+       "name": "Anna",
+       "bytes": 63228090,
+       "licence": "CC-BY-4.0",
+       "source": "Piper voice hu_HU-anna-medium (rhasspy/piper-voices; base Hi-Fi TTS, NVIDIA, reader Cori Samuel)"
+      }
+     ]
     }
    }
   },
@@ -749,6 +793,17 @@
      "licence": "Unicode-3.0",
      "source": "Unicode CLDR annotations 49.0.0",
      "bytes": 123343
+    },
+    "voice": {
+     "voices": [
+      {
+       "id": "it-paola",
+       "name": "Paola",
+       "bytes": 63228098,
+       "licence": "CC-BY-4.0",
+       "source": "Piper voice it_IT-paola-medium (rhasspy/piper-voices; base Hi-Fi TTS, NVIDIA, reader Cori Samuel)"
+      }
+     ]
     }
    }
   },
@@ -957,6 +1012,17 @@
      "licence": "Unicode-3.0",
      "source": "Unicode CLDR annotations 49.0.0",
      "bytes": 110117
+    },
+    "voice": {
+     "voices": [
+      {
+       "id": "pl-gosia",
+       "name": "Gosia",
+       "bytes": 63228115,
+       "licence": "CC-BY-4.0",
+       "source": "Piper voice pl_PL-gosia-medium (rhasspy/piper-voices; base Hi-Fi TTS, NVIDIA, reader Cori Samuel)"
+      }
+     ]
     }
    }
   },
@@ -1041,6 +1107,17 @@
      "licence": "Unicode-3.0",
      "source": "Unicode CLDR annotations 49.0.0",
      "bytes": 99237
+    },
+    "voice": {
+     "voices": [
+      {
+       "id": "pt-tugao",
+       "name": "Tugão",
+       "bytes": 63228264,
+       "licence": "CC-BY-4.0",
+       "source": "Piper voice pt_PT-tugão-medium (rhasspy/piper-voices; base Hi-Fi TTS, NVIDIA, reader Cori Samuel)"
+      }
+     ]
     }
    }
   },
@@ -1125,6 +1202,17 @@
      "licence": "Unicode-3.0",
      "source": "Unicode CLDR annotations 49.0.0",
      "bytes": 116512
+    },
+    "voice": {
+     "voices": [
+      {
+       "id": "ro-mihai",
+       "name": "Mihai",
+       "bytes": 63228148,
+       "licence": "CC0-1.0",
+       "source": "Piper voice ro_RO-mihai-medium (rhasspy/piper-voices)"
+      }
+     ]
     }
    }
   },
@@ -1292,6 +1380,17 @@
      "licence": "Unicode-3.0",
      "source": "Unicode CLDR annotations 49.0.0",
      "bytes": 91098
+    },
+    "voice": {
+     "voices": [
+      {
+       "id": "sq-edon",
+       "name": "Edon",
+       "bytes": 63228192,
+       "licence": "CC0-1.0",
+       "source": "Piper voice sq_AL-edon-medium (rhasspy/piper-voices)"
+      }
+     ]
     }
    }
   },

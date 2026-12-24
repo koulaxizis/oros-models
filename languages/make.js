@@ -52,10 +52,30 @@ const LANGS = [
 ];
 
 // Reading voices orOS's voicekit knows, free for any use (Bible VOICE-*).
-// bytes: the voice's own files (model + config) in oros-models-vision.
+// bytes: the voice's own files (model + config) in oros-models-vision
+// (de) or koulaxizis/oros-voices (LANG-DL Λ4: the others; CC BY 4.0 ones
+// come from the Hi-Fi TTS base model, credited in orOS).
 const VOICES = {
   de: [{ id: "de-thorsten", name: "Thorsten", bytes: 63221984 + 6455, licence: "CC0-1.0",
-         source: "Piper voice de_DE-thorsten-medium (Thorsten-Voice, rhasspy/piper-voices)" }]
+         source: "Piper voice de_DE-thorsten-medium (Thorsten-Voice, rhasspy/piper-voices)" }],
+  es: [{ id: "es-davefx", name: "Davefx", bytes: 63221984 + 6175, licence: "CC0-1.0",
+         source: "Piper voice es_ES-davefx-medium (rhasspy/piper-voices)" }],
+  it: [{ id: "it-paola", name: "Paola", bytes: 63221984 + 6114, licence: "CC-BY-4.0",
+         source: "Piper voice it_IT-paola-medium (rhasspy/piper-voices; base Hi-Fi TTS, NVIDIA, reader Cori Samuel)" }],
+  pt: [{ id: "pt-tugao", name: "Tugão", bytes: 63221984 + 6280, licence: "CC-BY-4.0",
+         source: "Piper voice pt_PT-tugão-medium (rhasspy/piper-voices; base Hi-Fi TTS, NVIDIA, reader Cori Samuel)" }],
+  ro: [{ id: "ro-mihai", name: "Mihai", bytes: 63221984 + 6164, licence: "CC0-1.0",
+         source: "Piper voice ro_RO-mihai-medium (rhasspy/piper-voices)" }],
+  fi: [{ id: "fi-harri", name: "Harri", bytes: 63221984 + 6079, licence: "CC0-1.0",
+         source: "Piper voice fi_FI-harri-medium (rhasspy/piper-voices)" }],
+  hu: [{ id: "hu-anna", name: "Anna", bytes: 63221984 + 6106, licence: "CC-BY-4.0",
+         source: "Piper voice hu_HU-anna-medium (rhasspy/piper-voices; base Hi-Fi TTS, NVIDIA, reader Cori Samuel)" }],
+  cs: [{ id: "cs-jirka", name: "Jirka", bytes: 63221984 + 6154, licence: "CC-BY-4.0",
+         source: "Piper voice cs_CZ-jirka-medium (rhasspy/piper-voices; base Hi-Fi TTS, NVIDIA, reader Cori Samuel)" }],
+  pl: [{ id: "pl-gosia", name: "Gosia", bytes: 63221984 + 6131, licence: "CC-BY-4.0",
+         source: "Piper voice pl_PL-gosia-medium (rhasspy/piper-voices; base Hi-Fi TTS, NVIDIA, reader Cori Samuel)" }],
+  sq: [{ id: "sq-edon", name: "Edon", bytes: 63221984 + 6208, licence: "CC0-1.0",
+         source: "Piper voice sq_AL-edon-medium (rhasspy/piper-voices)" }]
 };
 
 // Spell checking (Λ2): Hunspell dictionaries in spell/<code>/ (<code>.aff,

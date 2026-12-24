@@ -125,6 +125,30 @@ function filesPart(files, licence, source, extra) {
   return Object.assign(out, extra || {});
 }
 
+// Λ5: Chromium's own dictionary for the same language (languages/
+// chromium-spell.js, spell/<code>/chromium/), for orOS USB's and orOS
+// Portable's browser only; orOS itself never downloads it. lang is
+// Chromium's language-region; each file (gzip of the .bdic) lists the names the browser may
+// look for it under (a -3-1 file also serves Chromium releases that still
+// ask for -3-0).
+const CHROMIUM = require("./chromium-spell.js");
+function chromiumSpell(code) {
+  const reg = CHROMIUM.REGION[code], dir = "spell/" + code + "/chromium/";
+  if (!reg || !fs.existsSync(path.join(ROOT, dir))) return null;
+  const names = fs.readdirSync(path.join(ROOT, dir)).filter((n) => /\.bdic\.gz$/.test(n)).sort();
+  if (!names.length) return null;
+  const files = names.map((n) => {
+    const f = fileOf(dir + n);
+    const b = n.replace(/\.gz$/, "");
+    f.names = [b];
+    const m = /^(.*)-3-1\.bdic$/.exec(b);
+    if (m && names.indexOf(m[1] + "-3-0.bdic.gz") === -1) f.names.push(m[1] + "-3-0.bdic");
+    return f;
+  });
+  return { lang: reg, files, bytes: files.reduce((n, f) => n + f.size, 0),
+    source: "Chromium hunspell_dictionaries " + CHROMIUM.COMMIT.slice(0, 12) + " (README in the folder)" };
+}
+
 function translatePart(code) {
   const pairs = [code + "-en", "en-" + code].filter((p) => TR.pairs[p]);
   if (!pairs.length) return null;
@@ -139,6 +163,10 @@ LANGS.forEach(([code, en, el, own]) => {
   const t = translatePart(code);
   if (t) parts.translate = t;
   if (SPELL[code]) parts.spell = filesPart(["spell/" + code + "/" + code + ".aff", "spell/" + code + "/" + code + ".dic.gz"], SPELL[code][0], SPELL[code][1]);
+  if (parts.spell) {
+    const c = chromiumSpell(code);
+    if (c) parts.spell.chromium = c;
+  }
   if (OCR[code]) parts.ocr = filesPart(["ocr/" + OCR[code] + ".traineddata.gz", "ocr/eng.traineddata.gz", "ocr/ell.traineddata.gz"],
     "Apache-2.0", "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)", { tess: OCR[code] });
   if (fs.existsSync(path.join(ROOT, "keyboard", code + ".json")))

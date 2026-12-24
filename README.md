@@ -102,6 +102,15 @@ the index:
   MPL, BSD or MIT as the dictionary states, listed in the index). orOS
   reads them as data only. No dictionary yet for Finnish, Japanese and
   Chinese.
+- `spell/<code>/chromium/` — the same language's dictionary in Chromium's
+  own `.bdic` format, for the browser of orOS USB and orOS Portable (web
+  pages and plain text fields), so it never fetches one from Google:
+  unchanged copies of [Chromium's hunspell_dictionaries](https://chromium.googlesource.com/chromium/deps/hunspell_dictionaries/)
+  at a pinned commit, gzipped (`<name>.bdic.gz`), with the README that
+  names each one's authors and licence. `languages/chromium-spell.js`
+  copies them; the index lists them under `spell.chromium` (Chromium's
+  language tag, and per file the names the browser may look for). orOS
+  itself never downloads them. None for Arabic (Chromium has none).
 - `ocr/` — Tesseract [tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast)
   models (`<code>.traineddata.gz`, gzip of the unchanged file; Apache-2.0,
   `ocr/LICENSE.txt`), with English and Greek, which every language's text

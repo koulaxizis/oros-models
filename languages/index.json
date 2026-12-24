@@ -18,6 +18,46 @@
      "bytes": 50816985,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/ar/ar.aff",
+       "size": 86949,
+       "sha": "cec30b8621001e49618feb05aec1984c5fcfbf7d2ec309901d5cbf66585217a3"
+      },
+      {
+       "p": "spell/ar/ar.dic.gz",
+       "size": 1523482,
+       "sha": "007a7ad225bd156a3dabf2a33b7a227d99beee9df846d93617dba77d3d9f1a58"
+      }
+     ],
+     "licence": "GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1",
+     "source": "Ayaspell (LibreOffice dictionaries)",
+     "bytes": 1610431
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/ara.traineddata.gz",
+       "size": 720276,
+       "sha": "60a0bbe2038fe0418f37fd78182c543317b2fb69358e803984383a81bc4a0ad1"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 3400234,
+     "tess": "ara"
     }
    }
   },
@@ -37,6 +77,46 @@
      "bytes": 50436794,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/bg/bg.aff",
+       "size": 58189,
+       "sha": "cb6bfc56d6b1e70c812061086d7ec5ad6aaf6d35acd927a035f1cee0188ea477"
+      },
+      {
+       "p": "spell/bg/bg.dic.gz",
+       "size": 290153,
+       "sha": "d5c605e49517d58b4ead3e50f43ed1c4088a58ef55ebfab3aecb84a370c4f9eb"
+      }
+     ],
+     "licence": "GPL-2.0 OR LGPL-2.1 OR MPL-1.1",
+     "source": "LibreOffice dictionaries via wooorm/dictionaries",
+     "bytes": 348342
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/bul.traineddata.gz",
+       "size": 806900,
+       "sha": "5b6212893876c1f9be41c86ab3007e111f41c9d86ff233ffd99859b2bbef3760"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 3486858,
+     "tess": "bul"
     }
    }
   },
@@ -56,6 +136,46 @@
      "bytes": 51238606,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/cs/cs.aff",
+       "size": 112714,
+       "sha": "175e02acb4786042a9c87e3cb6d3746e3a5b3079752118c2d4f0bb2c756ce72b"
+      },
+      {
+       "p": "spell/cs/cs.dic.gz",
+       "size": 889475,
+       "sha": "904936d0deadd5e8550ee7c1511e1e94a89a0ba5125489108f71521e7137a347"
+      }
+     ],
+     "licence": "GPL-2.0",
+     "source": "LibreOffice dictionaries via wooorm/dictionaries",
+     "bytes": 1002189
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/ces.traineddata.gz",
+       "size": 1732600,
+       "sha": "1a790c46877e49957ef230a686dae5314898bd0a1f1252dd8e4466483ec0bb78"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 4412558,
+     "tess": "ces"
     }
    }
   },
@@ -75,6 +195,46 @@
      "bytes": 51164994,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/de/de.aff",
+       "size": 19199,
+       "sha": "57fdd1b16aac2131003c91e0cf2a488becb970382a402a9ce089307301cb3ef0"
+      },
+      {
+       "p": "spell/de/de.dic.gz",
+       "size": 332286,
+       "sha": "d20d4d7c9dde6bcc7c3c5063430aaf759917807b07e67ebb1abb45d883f19732"
+      }
+     ],
+     "licence": "GPL-2.0 OR GPL-3.0",
+     "source": "igerman98 (LibreOffice) via wooorm/dictionaries",
+     "bytes": 351485
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/deu.traineddata.gz",
+       "size": 853415,
+       "sha": "e4888b3bd6569d1bc21f45b517f006716c47cee6f11007dde689aa2a99af3d4d"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 3533373,
+     "tess": "deu"
     },
     "voice": {
      "voices": [
@@ -105,6 +265,46 @@
      "bytes": 51614406,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/es/es.aff",
+       "size": 167135,
+       "sha": "892039d59db11d747061b81c3a92a52d48ba0e055b5835af1943cbd3c2fba85b"
+      },
+      {
+       "p": "spell/es/es.dic.gz",
+       "size": 206011,
+       "sha": "f23d18299aa6c4d9f337311b838987735db497d5723b60bf7aabb787ad22c610"
+      }
+     ],
+     "licence": "GPL-3.0 OR LGPL-3.0 OR MPL-1.1",
+     "source": "RLA-ES via wooorm/dictionaries",
+     "bytes": 373146
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/spa.traineddata.gz",
+       "size": 1132419,
+       "sha": "f06d57281e3b57df60e979937b8c0eaa56038c38c16b3d24ada9f550b8a3bb63"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 3812377,
+     "tess": "spa"
     }
    }
   },
@@ -124,6 +324,29 @@
      "bytes": 50799907,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/fin.traineddata.gz",
+       "size": 3783618,
+       "sha": "ffc25e2d9cfbf85fe7163d8249dfed8265b4ef46a2b0e5e6f6794b4e3eb44519"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 6463576,
+     "tess": "fin"
     }
    }
   },
@@ -143,6 +366,46 @@
      "bytes": 51987187,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/fr/fr.aff",
+       "size": 199870,
+       "sha": "05a735d34c912e4e381ff08ee7c747923ccf5cf9dca81d8467982fa1ca51c2b7"
+      },
+      {
+       "p": "spell/fr/fr.dic.gz",
+       "size": 313959,
+       "sha": "cc9edfdb179ec6f2a0bf20faffb3e19380836a487a0ab1906eda319a15aacac6"
+      }
+     ],
+     "licence": "MPL-2.0",
+     "source": "Grammalecte via wooorm/dictionaries",
+     "bytes": 513829
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/fra.traineddata.gz",
+       "size": 608474,
+       "sha": "f62c5f6697ebd5a2deb63313ef3687248426048b88d689e4978939d207973607"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 3288432,
+     "tess": "fra"
     }
    }
   },
@@ -162,6 +425,46 @@
      "bytes": 41485858,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/hu/hu.aff",
+       "size": 807888,
+       "sha": "da5cecde3c1afb67990030f1ffe8fb9859983c9305fc207abeb5475f8f002237"
+      },
+      {
+       "p": "spell/hu/hu.dic.gz",
+       "size": 544193,
+       "sha": "773524d17c875d04d0d5d89abe7b8b37b08aa3789a5f09a366103f9237233dd1"
+      }
+     ],
+     "licence": "GPL-2.0 OR LGPL-2.1 OR MPL-1.1",
+     "source": "Magyar Ispell via wooorm/dictionaries",
+     "bytes": 1352081
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/hun.traineddata.gz",
+       "size": 2363287,
+       "sha": "29f7019119cae0d51efa5ba53ab3bc5e55566fcb429e17e3966647ed0ff3c91f"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 5043245,
+     "tess": "hun"
     }
    }
   },
@@ -181,6 +484,46 @@
      "bytes": 52752136,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/it/it.aff",
+       "size": 70020,
+       "sha": "5770cd3e16d494c045b4a9a4a9fcd7962577e642d0384a7129c020a12cdd2c79"
+      },
+      {
+       "p": "spell/it/it.dic.gz",
+       "size": 346892,
+       "sha": "3a4cab1c979cf847359d6f99bdaf0aebb9e8104ef81389823bd42f01e4340e1a"
+      }
+     ],
+     "licence": "GPL-3.0",
+     "source": "LibreOffice dictionaries via wooorm/dictionaries",
+     "bytes": 416912
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/ita.traineddata.gz",
+       "size": 1277924,
+       "sha": "ecffdacc15d057ab1da430fbf73cc77996e07a42a8df78839bda41ee764aa173"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 3957882,
+     "tess": "ita"
     }
    }
   },
@@ -199,6 +542,29 @@
      "bytes": 36229257,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/jpn.traineddata.gz",
+       "size": 1523471,
+       "sha": "df4baa382fde253dbc7b4e5df9f84864e7fbb4b272e4bc5c7cc3d9c989a33bcb"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 4203429,
+     "tess": "jpn"
     }
    }
   },
@@ -218,6 +584,46 @@
      "bytes": 51625952,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/nl/nl.aff",
+       "size": 46732,
+       "sha": "b430d9cf5f4170d9e5072397927e1402b34aa877d1f4c8fbc00dab6370d87312"
+      },
+      {
+       "p": "spell/nl/nl.dic.gz",
+       "size": 805642,
+       "sha": "3ca2525f597b35f938205f34c4c0a0fd27f9c327165420c226b1c5baf455d749"
+      }
+     ],
+     "licence": "BSD-3-Clause OR CC-BY-3.0",
+     "source": "OpenTaal via wooorm/dictionaries",
+     "bytes": 852374
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/nld.traineddata.gz",
+       "size": 2978213,
+       "sha": "33a304bedecc823a1e5f6c14998c9b97cd6c5f4aa45cc68d60e02c22e44d5217"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 5658171,
+     "tess": "nld"
     }
    }
   },
@@ -237,6 +643,46 @@
      "bytes": 50398319,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/pl/pl.aff",
+       "size": 268824,
+       "sha": "de7b54a8fa37562d58b481cf3d87a63e3dcc2d74021f6403eb0e4f5df9ecc225"
+      },
+      {
+       "p": "spell/pl/pl.dic.gz",
+       "size": 1102745,
+       "sha": "40a3fa36bea039efbd8a6097d2dc47a2e2f6bc362b2388b81c4a238a0daf5144"
+      }
+     ],
+     "licence": "GPL-3.0 OR LGPL-3.0 OR MPL-2.0",
+     "source": "SJP.PL via wooorm/dictionaries",
+     "bytes": 1371569
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/pol.traineddata.gz",
+       "size": 2040174,
+       "sha": "563a93ffacedc6d25cd87a3728100b1fb1d5612d814bd150c8358dee511ed543"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 4720132,
+     "tess": "pol"
     }
    }
   },
@@ -256,6 +702,46 @@
      "bytes": 51463255,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/pt/pt.aff",
+       "size": 979789,
+       "sha": "a9f3621b94eb4d6838474bf9982027758e77dcb248815f49409b1a4a477dbd27"
+      },
+      {
+       "p": "spell/pt/pt.dic.gz",
+       "size": 1282877,
+       "sha": "09a3620a5308773beae2f9be2be3efa4cdbbb7abbd4feb2a5395a2289b2c0777"
+      }
+     ],
+     "licence": "LGPL-3.0 OR MPL-2.0",
+     "source": "VERO (Brazil) via wooorm/dictionaries",
+     "bytes": 2262666
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/por.traineddata.gz",
+       "size": 1004329,
+       "sha": "fa0f18462c8f65e025119940f1577462beca8990f2674e66fb1029994bffa020"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 3684287,
+     "tess": "por"
     }
    }
   },
@@ -275,6 +761,46 @@
      "bytes": 29729171,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/ro/ro.aff",
+       "size": 55040,
+       "sha": "3ee127a667bdec829faee546ae32033e8f10f7c63117f9b572ef03ad9df2b76b"
+      },
+      {
+       "p": "spell/ro/ro.dic.gz",
+       "size": 585945,
+       "sha": "d7ccb160a5ef02317043b714594c8125e2a792448635b31c5641d86a1d184f0b"
+      }
+     ],
+     "licence": "GPL-2.0 OR LGPL-2.1 OR MPL-1.1",
+     "source": "ROSPELL via wooorm/dictionaries",
+     "bytes": 640985
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/ron.traineddata.gz",
+       "size": 1087206,
+       "sha": "4aa195b6edd846df33de765c18a3f00221195cef7873269c04b7d0d26bd2f83a"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 3767164,
+     "tess": "ron"
     }
    }
   },
@@ -293,6 +819,46 @@
      "bytes": 14995467,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/ru/ru.aff",
+       "size": 71236,
+       "sha": "38ce7d4af78e211e9bafe4bf7e3d6a2c420591136cb738ec6648f8fdf6524cd7"
+      },
+      {
+       "p": "spell/ru/ru.dic.gz",
+       "size": 593815,
+       "sha": "706fba1103e0dbad446ace6bfdd864a3c0fc30b5cfee6da2f822e9226d3611b1"
+      }
+     ],
+     "licence": "BSD-3-Clause",
+     "source": "LibreOffice dictionaries via wooorm/dictionaries",
+     "bytes": 665051
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/rus.traineddata.gz",
+       "size": 1610171,
+       "sha": "96ee63cb5fdc4eec75314ef05f82c61b1f99f73136931977dc4c86b4f9189eae"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 4290129,
+     "tess": "rus"
     }
    }
   },
@@ -312,6 +878,46 @@
      "bytes": 30546816,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/sq/sq.aff",
+       "size": 7764,
+       "sha": "d20b6a23431d28fe6d4e6327eedf846dbed1c3ffbb9574fdcfed4ec308422010"
+      },
+      {
+       "p": "spell/sq/sq.dic.gz",
+       "size": 673225,
+       "sha": "bb740abce76db1625c10ef649a565ce814052b851981e3b9ac80f4698c3c9c0e"
+      }
+     ],
+     "licence": "GPL-2.0-or-later",
+     "source": "LibreOffice dictionaries (shkenca.org)",
+     "bytes": 680989
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/sqi.traineddata.gz",
+       "size": 858071,
+       "sha": "5c361500b607c259ad3ea6302328e91d38acd02951064d743c2067fe114af628"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 3538029,
+     "tess": "sqi"
     }
    }
   },
@@ -331,6 +937,46 @@
      "bytes": 30504839,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/sv/sv.aff",
+       "size": 18581,
+       "sha": "ff8ddb979daa9f128e7489ece5edd666ada7af787933221543b7cecb2b3ed478"
+      },
+      {
+       "p": "spell/sv/sv.dic.gz",
+       "size": 726465,
+       "sha": "6eba311eba44c92c270e61781b63586e88ff33903e52dddba26493ebc785bbb1"
+      }
+     ],
+     "licence": "LGPL-3.0",
+     "source": "Den stora svenska ordlistan via wooorm/dictionaries",
+     "bytes": 745046
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/swe.traineddata.gz",
+       "size": 2512944,
+       "sha": "aaeb07b84d8da232b887c7324dd8280234d0d00fab213d9f78d6f8c398d14933"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 5192902,
+     "tess": "swe"
     }
    }
   },
@@ -350,6 +996,46 @@
      "bytes": 30343696,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/tr/tr.aff",
+       "size": 240814,
+       "sha": "6a390c79b054ad427cf9a6bf6de43463953cc1918e7f727e9dd4ebd4f9702f42"
+      },
+      {
+       "p": "spell/tr/tr.dic.gz",
+       "size": 2229858,
+       "sha": "e9e97bf594d292b4efdc07c4c3371cfa1cbb1c916191921413aa6a5900fdd920"
+      }
+     ],
+     "licence": "MIT",
+     "source": "tdd-ai/hunspell-tr via wooorm/dictionaries",
+     "bytes": 2470672
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/tur.traineddata.gz",
+       "size": 2017169,
+       "sha": "644d2c99a79ffc78e9faa052012f219a29b86960e4f4905a5f4dee1771e34dc9"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 4697127,
+     "tess": "tur"
     }
    }
   },
@@ -369,6 +1055,46 @@
      "bytes": 39748632,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "spell": {
+     "files": [
+      {
+       "p": "spell/uk/uk.aff",
+       "size": 203292,
+       "sha": "4243327a3aa19c6db5a4fb2e0c4e3eba6ad26e7ccb8a3f4e634c28d9a2d18956"
+      },
+      {
+       "p": "spell/uk/uk.dic.gz",
+       "size": 1464828,
+       "sha": "bf4581189ef117893c5803eb3825551ac8aba311abb29bba7e484fa038720bfe"
+      }
+     ],
+     "licence": "GPL-3.0",
+     "source": "LibreOffice dictionaries via wooorm/dictionaries",
+     "bytes": 1668120
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/ukr.traineddata.gz",
+       "size": 1622494,
+       "sha": "fdefa2b837e7d622dfeb844b6ac0723194a730bd9ae6b27915ada7c1e35d4fa1"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 4302452,
+     "tess": "ukr"
     }
    }
   },
@@ -387,6 +1113,29 @@
      "bytes": 36745493,
      "licence": "MPL-2.0",
      "source": "Mozilla Firefox Translations (github.com/mozilla/translations)"
+    },
+    "ocr": {
+     "files": [
+      {
+       "p": "ocr/chi_sim.traineddata.gz",
+       "size": 1723430,
+       "sha": "4283fa5b14125acc2622823f2f96bb57e1d1374fa53a26164bc183d1d563df84"
+      },
+      {
+       "p": "ocr/eng.traineddata.gz",
+       "size": 1976293,
+       "sha": "2a66ec904bc0e7657b27e200a874c01e1bc8a58b756cbbaa9afbae736fa50edc"
+      },
+      {
+       "p": "ocr/ell.traineddata.gz",
+       "size": 703665,
+       "sha": "7b2bc7b25d09688c1bd895013928e18aa70bc5d9d30466d6b9ee404f286a69e0"
+      }
+     ],
+     "licence": "Apache-2.0",
+     "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
+     "bytes": 4403388,
+     "tess": "chi_sim"
     }
    }
   }

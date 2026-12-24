@@ -90,7 +90,24 @@ its own name) and its parts, each with its size, licence and source.
 Translation and voice parts point at files the mirrors already hold
 (`translate/` here, the voices in
 [oros-models-vision](https://github.com/koulaxizis/oros-models-vision)),
-which orOS checks by SHA-256 as before. A new language is one line in
+which orOS checks by SHA-256 as before. Spell checking and text
+recognition are plain files kept here, each with its size and SHA-256 in
+the index:
+
+- `spell/<code>/` — Hunspell dictionaries (`<code>.aff`, `<code>.dic.gz`
+  = gzip of the unchanged `.dic`), copied from
+  [wooorm/dictionaries](https://github.com/wooorm/dictionaries) (Arabic
+  and Albanian from [LibreOffice/dictionaries](https://github.com/LibreOffice/dictionaries));
+  each folder keeps its licence (`LICENSE.txt` / `README.txt`; GPL, LGPL,
+  MPL, BSD or MIT as the dictionary states, listed in the index). orOS
+  reads them as data only. No dictionary yet for Finnish, Japanese and
+  Chinese.
+- `ocr/` — Tesseract [tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast)
+  models (`<code>.traineddata.gz`, gzip of the unchanged file; Apache-2.0,
+  `ocr/LICENSE.txt`), with English and Greek, which every language's text
+  recognition loads too.
+
+A new language is one line in
 `languages/make.js`: run `node languages/make.js` and commit the index;
 never edit it by hand.
 

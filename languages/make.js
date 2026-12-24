@@ -14,7 +14,7 @@
 // kept (translation: translate/index.json and orOS translate/engine.js;
 // voices: koulaxizis/oros-models-vision index.json and orOS
 // voicekit/voicekit.js). Parts that are plain files kept here (from
-// wave Λ2 on) carry their own size and SHA-256 under "files".
+// wave Λ2 on: spell/, ocr/) carry their own size and SHA-256 under "files".
 //
 // A new language is one line in LANGS below; run `node languages/make.js`
 // and commit languages/index.json. Never edit index.json by hand.
@@ -22,6 +22,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
 
 const ROOT = path.join(__dirname, "..");
 const TR = JSON.parse(fs.readFileSync(path.join(ROOT, "translate", "index.json"), "utf8"));
@@ -57,6 +58,47 @@ const VOICES = {
          source: "Piper voice de_DE-thorsten-medium (Thorsten-Voice, rhasspy/piper-voices)" }]
 };
 
+// Spell checking (Λ2): Hunspell dictionaries in spell/<code>/ (<code>.aff,
+// <code>.dic.gz), unchanged copies of wooorm/dictionaries (from
+// LibreOffice and the projects named in each LICENSE.txt) or, for
+// Arabic and Albanian, of LibreOffice/dictionaries. licence as each
+// dictionary states it (SPDX).
+const SPELL = {
+  ar: ["GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1", "Ayaspell (LibreOffice dictionaries)"],
+  bg: ["GPL-2.0 OR LGPL-2.1 OR MPL-1.1", "LibreOffice dictionaries via wooorm/dictionaries"],
+  cs: ["GPL-2.0", "LibreOffice dictionaries via wooorm/dictionaries"],
+  de: ["GPL-2.0 OR GPL-3.0", "igerman98 (LibreOffice) via wooorm/dictionaries"],
+  es: ["GPL-3.0 OR LGPL-3.0 OR MPL-1.1", "RLA-ES via wooorm/dictionaries"],
+  fr: ["MPL-2.0", "Grammalecte via wooorm/dictionaries"],
+  hu: ["GPL-2.0 OR LGPL-2.1 OR MPL-1.1", "Magyar Ispell via wooorm/dictionaries"],
+  it: ["GPL-3.0", "LibreOffice dictionaries via wooorm/dictionaries"],
+  nl: ["BSD-3-Clause OR CC-BY-3.0", "OpenTaal via wooorm/dictionaries"],
+  pl: ["GPL-3.0 OR LGPL-3.0 OR MPL-2.0", "SJP.PL via wooorm/dictionaries"],
+  pt: ["LGPL-3.0 OR MPL-2.0", "VERO (Brazil) via wooorm/dictionaries"],
+  ro: ["GPL-2.0 OR LGPL-2.1 OR MPL-1.1", "ROSPELL via wooorm/dictionaries"],
+  ru: ["BSD-3-Clause", "LibreOffice dictionaries via wooorm/dictionaries"],
+  sq: ["GPL-2.0-or-later", "LibreOffice dictionaries (shkenca.org)"],
+  sv: ["LGPL-3.0", "Den stora svenska ordlistan via wooorm/dictionaries"],
+  tr: ["MIT", "tdd-ai/hunspell-tr via wooorm/dictionaries"],
+  uk: ["GPL-3.0", "LibreOffice dictionaries via wooorm/dictionaries"]
+};
+// Text recognition (Λ2): Tesseract tessdata_fast models in ocr/
+// (<tess>.traineddata.gz, gzip of the unchanged file, Apache-2.0).
+// English and Greek come with every language, so a page in two
+// languages reads in one go (orOS reads "<tess>+eng+ell").
+const OCR = { ar: "ara", bg: "bul", cs: "ces", de: "deu", es: "spa", fi: "fin", fr: "fra", hu: "hun", it: "ita",
+  ja: "jpn", nl: "nld", pl: "pol", pt: "por", ro: "ron", ru: "rus", sq: "sqi", sv: "swe", tr: "tur", uk: "ukr", zh: "chi_sim" };
+
+function fileOf(rel) {
+  const buf = fs.readFileSync(path.join(ROOT, rel));
+  return { p: rel, size: buf.length, sha: crypto.createHash("sha256").update(buf).digest("hex") };
+}
+function filesPart(files, licence, source, extra) {
+  const out = { files: files.map(fileOf), licence, source };
+  out.bytes = out.files.reduce((n, f) => n + f.size, 0);
+  return Object.assign(out, extra || {});
+}
+
 function translatePart(code) {
   const pairs = [code + "-en", "en-" + code].filter((p) => TR.pairs[p]);
   if (!pairs.length) return null;
@@ -70,6 +112,9 @@ LANGS.forEach(([code, en, el, own]) => {
   const parts = {};
   const t = translatePart(code);
   if (t) parts.translate = t;
+  if (SPELL[code]) parts.spell = filesPart(["spell/" + code + "/" + code + ".aff", "spell/" + code + "/" + code + ".dic.gz"], SPELL[code][0], SPELL[code][1]);
+  if (OCR[code]) parts.ocr = filesPart(["ocr/" + OCR[code] + ".traineddata.gz", "ocr/eng.traineddata.gz", "ocr/ell.traineddata.gz"],
+    "Apache-2.0", "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)", { tess: OCR[code] });
   if (VOICES[code]) parts.voice = { voices: VOICES[code].map((v) => ({ id: v.id, name: v.name, bytes: v.bytes, licence: v.licence, source: v.source })) };
   out.languages.push({ code, name: { en, el }, own, parts });
 });

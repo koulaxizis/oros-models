@@ -77,6 +77,23 @@ GitHub Pages serves up to 1 GB per site: a direction is 15 to 30 MB, all of
 them together about 885 MB, so a language more than these needs a second
 repository.
 
+## languages/
+
+The catalogue of **languages for your texts** (orOS Settings › Language &
+search › Languages for your texts, Bible LANG-DL). orOS itself speaks
+English and Greek; for any other language a person can download, on
+request only, what orOS has for it: translation, a reading voice, and
+(next waves) spell checking, text recognition, keyboards and emoji names.
+
+`languages/index.json` lists each language (code, English and Greek name,
+its own name) and its parts, each with its size, licence and source.
+Translation and voice parts point at files the mirrors already hold
+(`translate/` here, the voices in
+[oros-models-vision](https://github.com/koulaxizis/oros-models-vision)),
+which orOS checks by SHA-256 as before. A new language is one line in
+`languages/make.js`: run `node languages/make.js` and commit the index;
+never edit it by hand.
+
 ## assets/
 
 The icon and emoji packs of orOS Atelier ("Elements › More icons and emoji",

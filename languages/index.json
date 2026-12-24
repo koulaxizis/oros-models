@@ -58,6 +58,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 3400234,
      "tess": "ara"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/ar.json",
+       "size": 453,
+       "sha": "e0d5c75a3de2b5e01a4c318fc06e5e2d844ec645cd1725d3b6fc40ed4be5bd1a"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 453,
+     "typing": false
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/ar.json",
+       "size": 160037,
+       "sha": "93a47bdec268ddfc403035d448c88ab1a0c9e5cafb3142fb1b49a151b531e9e1"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 160037
     }
    }
   },
@@ -117,6 +142,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 3486858,
      "tess": "bul"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/bg.json",
+       "size": 23758,
+       "sha": "2c976199c1749c09712cb7edeb9e282463611bd8e2176d3e6dbbf6ef2a42c9ac"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 23758,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/bg.json",
+       "size": 149305,
+       "sha": "0fefb2d77b8078b8079edc7129e2ad949c7b141dcebb42d6284a0fdba44ecf93"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 149305
     }
    }
   },
@@ -176,6 +226,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 4412558,
      "tess": "ces"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/cs.json",
+       "size": 12562,
+       "sha": "993aa2bcf8285d3be8797567bfd86f99d2a73d28a2248570b4a22ed61ae35534"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 12562,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/cs.json",
+       "size": 149069,
+       "sha": "294ae91b44f9239aa609bfe145e2524e1619586c870fde55527993ef2ff52281"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 149069
     }
    }
   },
@@ -235,6 +310,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 3533373,
      "tess": "deu"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/de.json",
+       "size": 2639,
+       "sha": "777ae3d452f63dc2e5e35e429fa0eb5aaf115b725ce4fb4f27ed9a559a22b580"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 2639,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/de.json",
+       "size": 105751,
+       "sha": "a2dbcf6b937922c3e21a597bc2fc3dce1a85b5b1142617bc20f815c3245d8dba"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 105751
     },
     "voice": {
      "voices": [
@@ -305,6 +405,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 3812377,
      "tess": "spa"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/es.json",
+       "size": 15148,
+       "sha": "bbd0a23b6276023e7ab62d75087e96577ba1c3af1ec29bafe224bddf74ca7c8c"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 15148,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/es.json",
+       "size": 78868,
+       "sha": "7a9cd8bfde4f400ebe1201ef3f5c8390ae6493952dcaad8320d28267ecbd0798"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 78868
     }
    }
   },
@@ -347,6 +472,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 6463576,
      "tess": "fin"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/fi.json",
+       "size": 16024,
+       "sha": "3dfd2e3faf1c393eb02344ebd8b978708f9344cb2f5bb9559f535362c5d33136"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 16024,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/fi.json",
+       "size": 90099,
+       "sha": "236e678dba5fcbac873afd8ae1f04b0ef12bda8e47118053f5508a7bb7000a2e"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 90099
     }
    }
   },
@@ -406,6 +556,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 3288432,
      "tess": "fra"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/fr.json",
+       "size": 16140,
+       "sha": "0800333570147855dd6aa56271ba96de487bed53f3237d6647a5c0305d7c7629"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 16140,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/fr.json",
+       "size": 108394,
+       "sha": "f60c2273d6659ac031d584019c32bcbdff35abf20cb232a71f6934b950f0bfb1"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 108394
     }
    }
   },
@@ -465,6 +640,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 5043245,
      "tess": "hun"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/hu.json",
+       "size": 16861,
+       "sha": "2484438e1a8373aeac083cd4535fb0bb8b43b85d6d4a193ab2872b4757ba5d0f"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 16861,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/hu.json",
+       "size": 101706,
+       "sha": "925fa1108cf55083d92b2397df683a6258b6fce021dfeebb288b69e0b6c2659e"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 101706
     }
    }
   },
@@ -524,6 +724,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 3957882,
      "tess": "ita"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/it.json",
+       "size": 13703,
+       "sha": "862471a0290d937a85ef9164fc3b85ef21e5b8de9e1fc03a16667eeb3087fe9a"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 13703,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/it.json",
+       "size": 123343,
+       "sha": "67e20a0a47ae49dc7c7f16a88be3e65e4762166c3400ed28c55ecd4e2723566e"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 123343
     }
    }
   },
@@ -565,6 +790,18 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 4203429,
      "tess": "jpn"
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/ja.json",
+       "size": 118032,
+       "sha": "346f03edfa1ac2fcc49c1471a4b2b19e1d600671512c8213e834c1efdf9dcd37"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 118032
     }
    }
   },
@@ -624,6 +861,18 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 5658171,
      "tess": "nld"
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/nl.json",
+       "size": 103241,
+       "sha": "febd7afd888b877e2e937865e87298437e9460828fb7278cb2590c1d6df86a34"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 103241
     }
    }
   },
@@ -683,6 +932,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 4720132,
      "tess": "pol"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/pl.json",
+       "size": 318,
+       "sha": "21c0489c763c5a64b3fb1f40355a1cb5734e95c2217a845f5d2b403c943dc1c3"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 318,
+     "typing": false
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/pl.json",
+       "size": 110117,
+       "sha": "4cdcc08e88dc33537effcc98e2be2486fbb4875f1cf0297f961c382626b7a12a"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 110117
     }
    }
   },
@@ -742,6 +1016,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 3684287,
      "tess": "por"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/pt.json",
+       "size": 15787,
+       "sha": "b7899135bca556eb6d03b1d799d4f8e9b2227cfba695417f4118072dc87a617f"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 15787,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/pt.json",
+       "size": 99237,
+       "sha": "1cbcb85a77bf1b6ba190c62331d54713f336202f53c5e3a467fb82520224d671"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 99237
     }
    }
   },
@@ -801,6 +1100,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 3767164,
      "tess": "ron"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/ro.json",
+       "size": 14076,
+       "sha": "710eeed90b6c19c8ad6f29c4f34589360cb186ce7331a419b3326eb4e9d6325e"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 14076,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/ro.json",
+       "size": 116512,
+       "sha": "4ccac8c4b50c249cf31003ba51e69727710e407d1cc4bf52f22f20884316d238"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 116512
     }
    }
   },
@@ -859,6 +1183,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 4290129,
      "tess": "rus"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/ru.json",
+       "size": 31785,
+       "sha": "59cb0cf368d5719016a69c2651a137f9113119d2753f05f272293cf616123f11"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 31785,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/ru.json",
+       "size": 179274,
+       "sha": "14fd2ca8ccab90f347e15803d0ac2d03ad8b8d8aeeb966afda53040ac98bcf71"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 179274
     }
    }
   },
@@ -918,6 +1267,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 3538029,
      "tess": "sqi"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/sq.json",
+       "size": 1676,
+       "sha": "a095c95792ad636a35861f04e96980e9650d9c0b0a0ea107ef35f7e9f48e1f64"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 1676,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/sq.json",
+       "size": 91098,
+       "sha": "9556865d3f9abe6bd74f87dbd08e654e0c2d73963c97aab96598831474c1f8d3"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 91098
     }
    }
   },
@@ -977,6 +1351,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 5192902,
      "tess": "swe"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/sv.json",
+       "size": 15518,
+       "sha": "3f1eb5272171173a99d4571797834388cab5b4aea67cf81a09ff28031194588a"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 15518,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/sv.json",
+       "size": 77145,
+       "sha": "90b43a0025921dc40d60c7c474882c315a1a08181f7fb9a9df03756e6371a2ab"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 77145
     }
    }
   },
@@ -1036,6 +1435,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 4697127,
      "tess": "tur"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/tr.json",
+       "size": 24227,
+       "sha": "93b6d08f2e257f25c5b16b360ffe91dd085146687db5b38774a50944b9e91b33"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 24227,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/tr.json",
+       "size": 95599,
+       "sha": "8f5f21716e66928ee16fab14134a3035b7521987997b7aa59d910835b556c673"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 95599
     }
    }
   },
@@ -1095,6 +1519,31 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 4302452,
      "tess": "ukr"
+    },
+    "keyboard": {
+     "files": [
+      {
+       "p": "keyboard/uk.json",
+       "size": 23398,
+       "sha": "a4d59e15912a1e81f99ee15c80ef4a369a161fcc7192ba162c08ddcf9a4502a2"
+      }
+     ],
+     "licence": "MIT",
+     "source": "xkeyboard-config layouts; practice texts from public-domain literature",
+     "bytes": 23398,
+     "typing": true
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/uk.json",
+       "size": 186495,
+       "sha": "104fc469347465b86abc0d75cf35386b8551da528e44cd66ca135a4b5d03cd38"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 186495
     }
    }
   },
@@ -1136,6 +1585,18 @@
      "source": "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)",
      "bytes": 4403388,
      "tess": "chi_sim"
+    },
+    "emoji": {
+     "files": [
+      {
+       "p": "emoji/zh.json",
+       "size": 98499,
+       "sha": "e03020491606941736f013a45aff0067931190b75e0e7227fb07cc7c859ec52c"
+      }
+     ],
+     "licence": "Unicode-3.0",
+     "source": "Unicode CLDR annotations 49.0.0",
+     "bytes": 98499
     }
    }
   }

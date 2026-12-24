@@ -14,7 +14,7 @@
 // kept (translation: translate/index.json and orOS translate/engine.js;
 // voices: koulaxizis/oros-models-vision index.json and orOS
 // voicekit/voicekit.js). Parts that are plain files kept here (from
-// wave Λ2 on: spell/, ocr/) carry their own size and SHA-256 under "files".
+// wave Λ2 on: spell/, ocr/; Λ3: keyboard/, emoji/) carry their own size and SHA-256 under "files".
 //
 // A new language is one line in LANGS below; run `node languages/make.js`
 // and commit languages/index.json. Never edit index.json by hand.
@@ -89,6 +89,12 @@ const SPELL = {
 const OCR = { ar: "ara", bg: "bul", cs: "ces", de: "deu", es: "spa", fi: "fin", fr: "fra", hu: "hun", it: "ita",
   ja: "jpn", nl: "nld", pl: "pol", pt: "por", ro: "ron", ru: "rus", sq: "sqi", sv: "swe", tr: "tur", uk: "ukr", zh: "chi_sim" };
 
+// Keyboards (Λ3): keyboard/<code>.json from languages/keyboards.js
+// (xkeyboard-config layouts; practice texts from public-domain
+// literature). typing: false = the on-screen keyboard only (see there).
+const KEYBOARD_TYPING_OFF = ["ar", "pl"];
+// Emoji names (Λ3): emoji/<code>.json from languages/emoji.js (CLDR).
+
 function fileOf(rel) {
   const buf = fs.readFileSync(path.join(ROOT, rel));
   return { p: rel, size: buf.length, sha: crypto.createHash("sha256").update(buf).digest("hex") };
@@ -115,6 +121,12 @@ LANGS.forEach(([code, en, el, own]) => {
   if (SPELL[code]) parts.spell = filesPart(["spell/" + code + "/" + code + ".aff", "spell/" + code + "/" + code + ".dic.gz"], SPELL[code][0], SPELL[code][1]);
   if (OCR[code]) parts.ocr = filesPart(["ocr/" + OCR[code] + ".traineddata.gz", "ocr/eng.traineddata.gz", "ocr/ell.traineddata.gz"],
     "Apache-2.0", "Tesseract tessdata_fast (github.com/tesseract-ocr/tessdata_fast)", { tess: OCR[code] });
+  if (fs.existsSync(path.join(ROOT, "keyboard", code + ".json")))
+    parts.keyboard = filesPart(["keyboard/" + code + ".json"], "MIT",
+      "xkeyboard-config layouts; practice texts from public-domain literature",
+      { typing: KEYBOARD_TYPING_OFF.indexOf(code) === -1 });
+  if (fs.existsSync(path.join(ROOT, "emoji", code + ".json")))
+    parts.emoji = filesPart(["emoji/" + code + ".json"], "Unicode-3.0", "Unicode CLDR annotations 49.0.0");
   if (VOICES[code]) parts.voice = { voices: VOICES[code].map((v) => ({ id: v.id, name: v.name, bytes: v.bytes, licence: v.licence, source: v.source })) };
   out.languages.push({ code, name: { en, el }, own, parts });
 });

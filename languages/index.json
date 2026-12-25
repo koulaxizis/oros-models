@@ -118,7 +118,22 @@
      ],
      "licence": "GPL-2.0 OR LGPL-2.1 OR MPL-1.1",
      "source": "LibreOffice dictionaries via wooorm/dictionaries",
-     "bytes": 348342
+     "bytes": 348342,
+     "chromium": {
+      "lang": "bg-BG",
+      "files": [
+       {
+        "p": "spell/bg/chromium/bg-BG-3-0.bdic.gz",
+        "size": 268796,
+        "sha": "0f4ceb56eb9f36c2cb9c1499373c7837bc01bf4a61770ead79596a474da89c6f",
+        "names": [
+         "bg-BG-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 268796,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -202,7 +217,22 @@
      ],
      "licence": "GPL-2.0",
      "source": "LibreOffice dictionaries via wooorm/dictionaries",
-     "bytes": 1002189
+     "bytes": 1002189,
+     "chromium": {
+      "lang": "cs-CZ",
+      "files": [
+       {
+        "p": "spell/cs/chromium/cs-CZ-3-0.bdic.gz",
+        "size": 897843,
+        "sha": "8d42108c021a7cc7459cbc4f14b1fb6d4499b4e74a9090f2511156b0c58bd189",
+        "names": [
+         "cs-CZ-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 897843,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -297,7 +327,23 @@
      ],
      "licence": "GPL-2.0 OR GPL-3.0",
      "source": "igerman98 (LibreOffice) via wooorm/dictionaries",
-     "bytes": 351485
+     "bytes": 351485,
+     "chromium": {
+      "lang": "de-DE",
+      "files": [
+       {
+        "p": "spell/de/chromium/de-DE-3-1.bdic.gz",
+        "size": 3303513,
+        "sha": "4da379f9c56a717e7fd70188352927f8818958b7a6f5e62804472cb7ed590f62",
+        "names": [
+         "de-DE-3-1.bdic",
+         "de-DE-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 3303513,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -392,7 +438,22 @@
      ],
      "licence": "GPL-3.0 OR LGPL-3.0 OR MPL-1.1",
      "source": "RLA-ES via wooorm/dictionaries",
-     "bytes": 373146
+     "bytes": 373146,
+     "chromium": {
+      "lang": "es-ES",
+      "files": [
+       {
+        "p": "spell/es/chromium/es-ES-3-0.bdic.gz",
+        "size": 304589,
+        "sha": "40fe257d86438da8adeca857462a1d091c69a3606be11652fc768fc03d00b36b",
+        "names": [
+         "es-ES-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 304589,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -565,7 +626,23 @@
      ],
      "licence": "MPL-2.0",
      "source": "Grammalecte via wooorm/dictionaries",
-     "bytes": 513829
+     "bytes": 513829,
+     "chromium": {
+      "lang": "fr-FR",
+      "files": [
+       {
+        "p": "spell/fr/chromium/fr-FR-3-1.bdic.gz",
+        "size": 339179,
+        "sha": "38d2c101a576be32ea1ff649e822d1abe719400adf5ac9cddd121f144923d03e",
+        "names": [
+         "fr-FR-3-1.bdic",
+         "fr-FR-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 339179,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -649,7 +726,23 @@
      ],
      "licence": "GPL-2.0 OR LGPL-2.1 OR MPL-1.1",
      "source": "Magyar Ispell via wooorm/dictionaries",
-     "bytes": 1352081
+     "bytes": 1352081,
+     "chromium": {
+      "lang": "hu-HU",
+      "files": [
+       {
+        "p": "spell/hu/chromium/hu-HU-3-1.bdic.gz",
+        "size": 493536,
+        "sha": "9f59061fc54f91ad98b50738aaba83b8843b12e25e725ae9436840ceeee39b81",
+        "names": [
+         "hu-HU-3-1.bdic",
+         "hu-HU-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 493536,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -744,7 +837,22 @@
      ],
      "licence": "GPL-3.0",
      "source": "LibreOffice dictionaries via wooorm/dictionaries",
-     "bytes": 416912
+     "bytes": 416912,
+     "chromium": {
+      "lang": "it-IT",
+      "files": [
+       {
+        "p": "spell/it/chromium/it-IT-3-0.bdic.gz",
+        "size": 361805,
+        "sha": "7549b9ff5f57b588bd791f1936a599941838b8cd6912e03b11db70266b95be59",
+        "names": [
+         "it-IT-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 361805,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -892,7 +1000,23 @@
      ],
      "licence": "BSD-3-Clause OR CC-BY-3.0",
      "source": "OpenTaal via wooorm/dictionaries",
-     "bytes": 852374
+     "bytes": 852374,
+     "chromium": {
+      "lang": "nl-NL",
+      "files": [
+       {
+        "p": "spell/nl/chromium/nl-NL-3-1.bdic.gz",
+        "size": 840642,
+        "sha": "0795a44b4303bc0141fd6ba2fb793360c83768ddd53bddb2353c31910962333e",
+        "names": [
+         "nl-NL-3-1.bdic",
+         "nl-NL-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 840642,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -963,7 +1087,22 @@
      ],
      "licence": "GPL-3.0 OR LGPL-3.0 OR MPL-2.0",
      "source": "SJP.PL via wooorm/dictionaries",
-     "bytes": 1371569
+     "bytes": 1371569,
+     "chromium": {
+      "lang": "pl-PL",
+      "files": [
+       {
+        "p": "spell/pl/chromium/pl-PL-3-0.bdic.gz",
+        "size": 1076865,
+        "sha": "bc7e9e29e647262cf7e9c69360e7db4c01e291cf56cc14522d05494e47f94b4c",
+        "names": [
+         "pl-PL-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 1076865,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -1058,7 +1197,23 @@
      ],
      "licence": "LGPL-3.0 OR MPL-2.0",
      "source": "VERO (Brazil) via wooorm/dictionaries",
-     "bytes": 2262666
+     "bytes": 2262666,
+     "chromium": {
+      "lang": "pt-BR",
+      "files": [
+       {
+        "p": "spell/pt/chromium/pt-BR-3-1.bdic.gz",
+        "size": 1571230,
+        "sha": "5d09a6c64a35ab4b38bbaea8e2a793fe8cd22749674365e00338bd7b36a28be6",
+        "names": [
+         "pt-BR-3-1.bdic",
+         "pt-BR-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 1571230,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -1153,7 +1308,23 @@
      ],
      "licence": "GPL-2.0 OR LGPL-2.1 OR MPL-1.1",
      "source": "ROSPELL via wooorm/dictionaries",
-     "bytes": 640985
+     "bytes": 640985,
+     "chromium": {
+      "lang": "ro-RO",
+      "files": [
+       {
+        "p": "spell/ro/chromium/ro-RO-3-1.bdic.gz",
+        "size": 476170,
+        "sha": "fdb6ab8d6f242dffcfa9ba81add74af0c449eaa42d6f5820a3d8fddafbde1636",
+        "names": [
+         "ro-RO-3-1.bdic",
+         "ro-RO-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 476170,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -1247,7 +1418,22 @@
      ],
      "licence": "BSD-3-Clause",
      "source": "LibreOffice dictionaries via wooorm/dictionaries",
-     "bytes": 665051
+     "bytes": 665051,
+     "chromium": {
+      "lang": "ru-RU",
+      "files": [
+       {
+        "p": "spell/ru/chromium/ru-RU-3-0.bdic.gz",
+        "size": 568140,
+        "sha": "3128dd4c31a666c854dd41abca8e7c6c1b9a03d843aeeb3c7f253496db710485",
+        "names": [
+         "ru-RU-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 568140,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -1331,7 +1517,22 @@
      ],
      "licence": "GPL-2.0-or-later",
      "source": "LibreOffice dictionaries (shkenca.org)",
-     "bytes": 680989
+     "bytes": 680989,
+     "chromium": {
+      "lang": "sq",
+      "files": [
+       {
+        "p": "spell/sq/chromium/sq-3-0.bdic.gz",
+        "size": 491909,
+        "sha": "182821643aef6b182f5bf5b934e0bbaa15fb80408ed0dcbdb55772db32a502f4",
+        "names": [
+         "sq-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 491909,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -1426,7 +1627,22 @@
      ],
      "licence": "LGPL-3.0",
      "source": "Den stora svenska ordlistan via wooorm/dictionaries",
-     "bytes": 745046
+     "bytes": 745046,
+     "chromium": {
+      "lang": "sv-SE",
+      "files": [
+       {
+        "p": "spell/sv/chromium/sv-SE-3-0.bdic.gz",
+        "size": 737441,
+        "sha": "280df784f9faaa4e290dd58b77e58de657576ff2eabd9c1e7ce504c2dec4eae2",
+        "names": [
+         "sv-SE-3-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 737441,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -1510,7 +1726,30 @@
      ],
      "licence": "MIT",
      "source": "tdd-ai/hunspell-tr via wooorm/dictionaries",
-     "bytes": 2470672
+     "bytes": 2470672,
+     "chromium": {
+      "lang": "tr-TR",
+      "files": [
+       {
+        "p": "spell/tr/chromium/tr-TR-4-0.bdic.gz",
+        "size": 3728285,
+        "sha": "4db26b8bc03f49b2939dfd1ddcc9d20102e1d0516aee0bb9401839bfee2bf146",
+        "names": [
+         "tr-TR-4-0.bdic"
+        ]
+       },
+       {
+        "p": "spell/tr/chromium/tr-TR-5-0.bdic.gz",
+        "size": 892512,
+        "sha": "d6a517e767d8e13b73eb5c8babe0ac8362efeb6a561b1feaeb7330a6c9dbabb5",
+        "names": [
+         "tr-TR-5-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 4620797,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
@@ -1594,7 +1833,22 @@
      ],
      "licence": "GPL-3.0",
      "source": "LibreOffice dictionaries via wooorm/dictionaries",
-     "bytes": 1668120
+     "bytes": 1668120,
+     "chromium": {
+      "lang": "uk-UA",
+      "files": [
+       {
+        "p": "spell/uk/chromium/uk-UA-5-0.bdic.gz",
+        "size": 1518152,
+        "sha": "7a934ef60085ce99a8b8829b7dae711032275c1497055c4a5d90a5fb103961fc",
+        "names": [
+         "uk-UA-5-0.bdic"
+        ]
+       }
+      ],
+      "bytes": 1518152,
+      "source": "Chromium hunspell_dictionaries 7829d0c2864e (README in the folder)"
+     }
     },
     "ocr": {
      "files": [
